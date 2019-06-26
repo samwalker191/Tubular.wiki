@@ -21,7 +21,7 @@
 | `owner_id` | integer | not null, indexed, foreign key |
 | `timestamps` | datetime | not null |
 
-* index on[`:owner_id`, `:url`], unique: true
+* `index on[:owner_id, :url], unique: true`
 
 ## `likes`
 
@@ -34,8 +34,8 @@
 | `comment_id | integer | indexed, foreign key |
 | `timestamps` | datetime | not null |
 
-* index on[`:user_id`, `:video_id`], unique: true
-* index on[`:user_id`, `:comment_id`], unique: true
+* `index on[:user_id, :video_id], unique: true`
+* `index on[:user_id, :comment_id], unique: true`
   - I haven't tried this, but I want a combo index on both so a user cannot like/dislike a video or comment 
    twice.
 
@@ -67,6 +67,6 @@
 | `channel_id` | integer | not null, indexed, foreign key |
 | `timestamps` | datetime | not null |
 
-* index on[`:user_id`, `:channel_id`], unique: true
+* `index on[:user_id, :channel_id], unique: true`
 
 
