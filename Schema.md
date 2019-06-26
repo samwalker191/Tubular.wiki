@@ -35,7 +35,7 @@
 | `liked` | boolean | not null |
 | `user_id` | integer | not null, indexed, foreign key |
 | `video_id` | integer | indexed, foreign key |
-| `comment_id | integer | indexed, foreign key |
+| `comment_id` | integer | indexed, foreign key |
 | `timestamps` | datetime | not null |
 
 * `index on[:user_id, :video_id], unique: true`
@@ -79,7 +79,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `video_id` | integer | not null, indexed, foreign key |
-| `user_id | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
 | `timestamps` | datetime | not null |
 
