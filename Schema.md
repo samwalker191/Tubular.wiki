@@ -70,4 +70,14 @@
 
 * `index on[:user_id, :channel_id], unique: true`
 
+## `playlists` 
 
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `video_id` | integer | not null, indexed, foreign key |
+| `user_id | integer | not null, indexed, foreign key |
+| `channel_id` | integer | indexed, foreign key |
+| `timestamps` | datetime | not null |
+
+* A person should be able to have their own personal playlists, channels can have playlists as well.
