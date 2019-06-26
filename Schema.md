@@ -9,6 +9,7 @@
 | `email` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
+| `profile_pic_url` | string | --- |
 | `timestamps` | datetime | not null |
 
 ## `videos`
