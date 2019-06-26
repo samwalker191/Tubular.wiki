@@ -19,6 +19,7 @@
 | `title` | string | not null, indexed |
 | `url` | string | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
+| `description` | text | --- |
 | `timestamps` | datetime | not null |
 
 * `index on[:owner_id, :url], unique: true`
