@@ -22,6 +22,7 @@
 | `owner_id` | integer | not null, indexed, foreign key |
 | `views` | integer | not null, default: 0 |
 | `description` | text | --- |
+| `thumbnail_pic_url` | string | --- |
 | `timestamps` | datetime | not null |
 
 * `index on[:owner_id, :url], unique: true`
