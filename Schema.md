@@ -79,7 +79,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `video_id` | integer | not null, indexed, foreign key |
-| `user_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
 | `timestamps` | datetime | not null |
 
