@@ -19,6 +19,7 @@
 | `title` | string | not null, indexed |
 | `url` | string | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
+| `views` | integer | not null, default: 0 |
 | `description` | text | --- |
 | `timestamps` | datetime | not null |
 
