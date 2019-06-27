@@ -25,7 +25,7 @@
 | `updated_at` | datetime | not null |
 
 * `owner_id` references `users`
-* `index on[:owner_id, :url], unique: true`
+* index on `[:owner_id, :url], unique: true`
 
 ## `likes`
 
@@ -41,8 +41,8 @@
 
 * `user_id` references `users`
 * `video_id` references `videos`
-* `index on[:user_id, :video_id], unique: true`
-* `index on[:user_id, :comment_id], unique: true`
+* index on `[:user_id, :video_id], unique: true`
+* index on `[:user_id, :comment_id], unique: true`
 
 ## `comments`
 
@@ -82,7 +82,7 @@
 
 * `user_id` references `users`
 * `channel_id` references `channels`
-* `index on[:user_id, :channel_id], unique: true`
+* index on `[:user_id, :channel_id], unique: true`
 
 ## `playlists` 
 
