@@ -89,14 +89,25 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `video_id` | integer | indexed, foreign key |
 | `user_id` | integer | indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
 | `title` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `video_id` references `videos`
 * `user_id` references `users`
 * `channel_id` references `channels`
+
+## `playlistings`
+
+| Column Name | Data Type | Details |
+| --- | --- | --- |
+| `id` | integer | not null, primary key |
+| `playlist_id` | integer | not null, foreign key |
+| `video_id` | integer | not null, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `playlist_id` references `playlists`
+* `video_id` references `videos`
 
