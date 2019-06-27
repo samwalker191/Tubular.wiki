@@ -63,7 +63,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key |
-| `name` | string | not null, indexed |
+| `title` | string | not null, indexed |
 | `description` | text | not null, default: 'No description' |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
