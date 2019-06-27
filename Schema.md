@@ -9,7 +9,8 @@
 | `email` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, indexed, unique |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ## `videos`
 
@@ -20,7 +21,8 @@
 | `owner_id` | integer | not null, indexed, foreign key |
 | `views` | integer | not null, default: 0 |
 | `description` | text | --- |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `owner_id` references `users`
 * `index on[:owner_id, :url], unique: true`
@@ -34,14 +36,13 @@
 | `user_id` | integer | not null, indexed, foreign key |
 | `video_id` | integer | indexed, foreign key |
 | `comment_id` | integer | indexed, foreign key |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `video_id` references `videos`
 * `index on[:user_id, :video_id], unique: true`
 * `index on[:user_id, :comment_id], unique: true`
-  - I haven't tried this, but I want a combo index on both so a user cannot like/dislike a video or comment 
-   twice.
 
 ## `comments`
 
@@ -51,7 +52,8 @@
 | `body` | string | not null |
 | `user_id` | integer | not null, indexed, foreign key |
 | `video_id` | integer | not null, indexed, foreign key |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `video_id` references `videos`
@@ -63,7 +65,8 @@
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `description` | text | --- |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `owner_id` references `users`
 
@@ -74,7 +77,8 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `channel_id` | integer | not null, indexed, foreign key |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `channel_id` references `channels`
@@ -88,7 +92,8 @@
 | `video_id` | integer | not null, indexed, foreign key |
 | `user_id` | integer | indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
-| `timestamps` | datetime | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `video_id` references `videos`
 * `user_id` references `users`
