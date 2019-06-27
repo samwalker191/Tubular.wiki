@@ -88,7 +88,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `video_id` | integer | not null, indexed, foreign key |
+| `video_id` | integer | indexed, foreign key |
 | `user_id` | integer | indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
