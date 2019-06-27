@@ -20,12 +20,11 @@
 | `title` | string | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `views` | integer | not null, default: 0 |
-| `description` | text | --- |
+| `description` | text | not null, default: 'No description' |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `owner_id` references `users`
-* index on `[:owner_id, :url], unique: true`
 
 ## `likes`
 
@@ -33,9 +32,9 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `liked` | boolean | not null |
-| `user_id` | integer | not null, indexed, foreign key |
-| `video_id` | integer | indexed, foreign key |
-| `comment_id` | integer | indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key, unique |
+| `video_id` | integer | indexed, foreign key, unique |
+| `comment_id` | integer | indexed, foreign key, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -64,7 +63,7 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key |
-| `description` | text | --- |
+| `description` | text | not null, default: 'No description' |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -75,8 +74,8 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
-| `channel_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key, unique |
+| `channel_id` | integer | not null, indexed, foreign key, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
