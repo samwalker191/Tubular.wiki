@@ -92,6 +92,7 @@
 | `video_id` | integer | indexed, foreign key |
 | `user_id` | integer | indexed, foreign key |
 | `channel_id` | integer | indexed, foreign key |
+| `title` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
