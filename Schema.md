@@ -75,12 +75,12 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key, unique |
+| `subscriber_id` | integer | not null, indexed, foreign key, unique |
 | `channel_id` | integer | not null, indexed, foreign key, unique |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `users`
+* `subscriber_id` references `users`
 * `channel_id` references `channels`
 * index on `[:user_id, :channel_id], unique: true`
 
