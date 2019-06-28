@@ -80,7 +80,7 @@
 
 * `subscriber_id` references `users`
 * `channel_id` references `channels`
-* index on `[:user_id, :channel_id], unique: true`
+* index on `[:subscriber_id, :channel_id], unique: true`
 
 ## `playlists` 
 
