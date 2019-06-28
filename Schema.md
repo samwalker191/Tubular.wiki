@@ -38,7 +38,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `likes` will reference both `comments` and `videos`
+* `likes` will reference both `comments` and `videos` via `likeable_id` and `likeable_type`
 * index on `[user_id, likeable_id, likeable_type], unique: true`
 
 ## `comments`
