@@ -108,29 +108,29 @@
                 id: 1,
                 liked: true,
                 userId: 2,
-                videoId: 1,
-                commentId: null,
+                likeableId: 1,
+                likeableType: 'video',
             },
             2: {
                 id: 2,
                 liked: true,
                 userId: 1,
-                videoId: null,
-                commentId: 1
+                likeableId: 1,
+                likeableType: 'comment'
             },
             3: {
                 id: 3,
                 liked: false,
                 userId: 2,
-                videoId: 2,
-                commentId: null
+                likeableId: 2,
+                likeableType: 'video'
             },
             4: {
                 id: 4,
                 liked: false,
                 userId: 2,
-                videoId: 4,
-                commentId: null
+                likeableId: 4,
+                likeableType: 'video'
             }
         },
         channels: {
