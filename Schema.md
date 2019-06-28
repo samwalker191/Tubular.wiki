@@ -32,15 +32,14 @@
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `liked` | boolean | not null |
-| `user_id` | integer | not null, indexed, foreign key, unique |
-| `likeable_id | integer | not null, indexed |
-| `likeable_type | string | not null, indexed |
+| `user_id` | integer | not null, indexed, foreign key |
+| `likeable_id` | integer | not null, indexed |
+| `likeable_type` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `users`
-* `video_id` references `videos`
-* index on `[likeable_id, likeable_type], unique: true`
+* `likes` will reference both `comments` and `videos`
+* index on `[user_id, likeable_id, likeable_type], unique: true`
 
 ## `comments`
 
