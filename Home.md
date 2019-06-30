@@ -4,3 +4,4 @@ Welcome to the YourTube wiki!
 
 * [Schema](https://github.com/samwalker191/YourTube/wiki/Schema)
 * [Sample State](https://github.com/samwalker191/YourTube/wiki/Sample-State)
+* [Backend Routes](https://github.com/samwalker191/YourTube/wiki/Backend-Routes)
