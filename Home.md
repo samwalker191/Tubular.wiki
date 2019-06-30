@@ -6,4 +6,4 @@ Welcome to the YourTube wiki!
 * [Sample State](https://github.com/samwalker191/YourTube/wiki/Sample-State)
 * [Backend Routes](https://github.com/samwalker191/YourTube/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/samwalker191/YourTube/wiki/Frontend-Routes)
-* [MVP List] (https://github.com/samwalker191/YourTube/wiki/MVP-List)
+* [MVP List](https://github.com/samwalker191/YourTube/wiki/MVP-List)
