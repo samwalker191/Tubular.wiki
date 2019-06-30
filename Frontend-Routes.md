@@ -39,4 +39,6 @@ The following routes will be defined in MainApp after the Header and Side-Nav:
     * `VideoIndex`
       * `VideoIndexItem`
     * `SubscriptionIndex`
+    * `PlaylistIndex`
+      * `PlaylistIndexItem`
     
