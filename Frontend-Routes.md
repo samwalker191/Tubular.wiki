@@ -31,9 +31,12 @@ The following routes will be defined in MainApp after the Header and Side-Nav:
   * `VideoForm`
 * `/video/:videoId/edit`
   * `VideoEdit`
+* `search/:query`
+  * `VideoIndex`
+    * `VideoIndexItem`
 * `/channel/:channelId`
   * `ChannelShow`
     * `VideoIndex`
       * `VideoIndexItem`
-    * `Subscription`
+    * `SubscriptionIndex`
     
