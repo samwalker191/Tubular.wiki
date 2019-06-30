@@ -60,7 +60,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
-| `owner_id` | integer | not null, indexed, foreign key |
+| `owner_id` | integer | not null, indexed, foreign key, unique |
 | `title` | string | not null, indexed |
 | `description` | text | not null, default: 'No description' |
 | `created_at` | datetime | not null |
