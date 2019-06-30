@@ -30,7 +30,7 @@ The following routes will be defined in MainApp after the Header and Side-Nav:
 * `/upload`
   * `VideoForm`
 * `/video/:videoId/edit`
-  * `VideoEdit`
+  * `VideoForm`
 * `search/:query`
   * `VideoIndex`
     * `VideoIndexItem`
