@@ -29,7 +29,7 @@
 
 ### `comments`
 
-* `POST /api/comments` - Create comment
+* `POST /api/video/:video_id/comments` - Create comment
 * `DELETE /api/comments/:id` - Remove comment
 
 ### `channels`
