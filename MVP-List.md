@@ -34,7 +34,7 @@ YourTube, a YouTube clone, is a video sharing application that allows users to u
 
 ### BONUS: Number of plays (07/10/2019, .5 days)
 * Videos will keep track of the number of times they are watched
-* Total views will be displayed on video show page
+* Total views will be displayed on video index and show pages
 
 ### BONUS: Likes/dislikes for comments (07/10/2019, .5 days)
 * Comments will have likes/dislikes
