@@ -2,7 +2,7 @@
 
 ## `users`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `username` | string | not null, unique, indexed |
@@ -14,7 +14,7 @@
 
 ## `videos`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed |
@@ -28,7 +28,7 @@
 
 ## `likes`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `liked` | boolean | not null |
@@ -43,7 +43,7 @@
 
 ## `comments`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `body` | string | not null |
@@ -57,7 +57,7 @@
 
 ## `channels`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `owner_id` | integer | not null, indexed, foreign key, unique |
@@ -70,7 +70,7 @@
 
 ## `subscriptions` 
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `subscriber_id` | integer | not null, indexed, foreign key, unique |
@@ -84,7 +84,7 @@
 
 ## `playlists` 
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | indexed, foreign key |
@@ -96,7 +96,7 @@
 
 ## `playlistings`
 
-| **Column Name** | **Data Type** | **Details** |
+| **column name** | **data type** | **details** |
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `playlist_id` | integer | not null, indexed, foreign key |
