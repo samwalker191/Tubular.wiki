@@ -1,6 +1,6 @@
 ## MVP List
 
-YourTube, a YouTube clone, is a video sharing application that allows users to upload and share videos. Users are able to view, comment, like and/or dislike shared videos. Some additional features include: Tracking number of video views, liking/disliking comments, and owning a channel that other users can subscribe to.
+Tubular, a YouTube clone, is a video sharing application that allows users to upload and share videos. Users are able to view, comment, like and/or dislike shared videos. Some additional features include: Tracking number of video views, liking/disliking comments, and owning a channel that other users can subscribe to.
 
 ### 1. Hosting on Heroku (07/03/2019)
 
